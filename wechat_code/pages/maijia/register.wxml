@@ -1,0 +1,34 @@
+<view class="register-container">
+<view class="content">
+<view class="avatar-box">
+<image class="avatar" src="http://clfile.zggen.cn/20231027/4b7b24d658fd400e849c8c2314e29d56.jpg" mode="aspectFit" />
+</view>
+<view class="box">
+<input type="text" placeholder="卖家账号" model:value="{{maijiazhanghao}}"  />
+</view>
+<view class="box">
+    <input type="password" placeholder="请输入密码"     model:value="{{mima}}" />
+</view>
+<view class="box">
+<input type="password" placeholder="请确认密码"     model:value="{{mima2}}"/>
+</view>
+    <view class="box">
+        <input type="text" placeholder="卖家姓名" model:value="{{maijiaxingming}}" />
+    </view>
+<view  class="box"    >
+    头像
+    <image class="upload-img"   bindtap="touxiangTap"   src="{{tempPathtouxiang}}" mode="aspectFill"></image>
+
+</view>
+<view class="item-box" >
+<picker mode="selector" range="{{xingbieList}}" value="{{xingbieIndex}}" bindchange="xingbieChange">
+    <input type="text" placeholder="性别"  value="{{xingbieList[xingbieIndex]}}" />
+</picker>
+</view>
+    <view class="box">
+        <input type="text" placeholder="手机" model:value="{{shouji}}" />
+    </view>
+    <button class="register-btn" bindtap="register">注册</button>
+
+</view>
+</view>

@@ -1,0 +1,130 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+
+    <view class="item-box">
+        <view class="item-label">商品名称</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.shangpinmingcheng==true}}"  placeholder="商品名称" model:value="{{shangpinmingcheng}}" />
+    </view>
+
+<view class="item-box"    bindtap="uploadshangpintupian">
+    <view   class="item-label">商品图片</view>
+    <image  src="{{shangpintupianPath?shangpintupianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+<view class="item-box">
+<view class="item-label" >商品类型</view>
+<picker   class="down-item-picker"     bindchange="shangpinleixingChange" value="{{shangpinleixingIndex}}"  range="{{shangpinleixingList}}">
+    <view class="down-item-picker-text">
+        {{shangpinleixingIndex||shangpinleixingIndex==0?shangpinleixingList[shangpinleixingIndex]:"请选择商品类型"}}
+    </view>
+</picker>
+</view>
+<view class="item-box">
+<view class="item-label" >新旧程度</view>
+<picker   class="down-item-picker"     bindchange="xinjiuchengduChange" value="{{xinjiuchengduIndex}}"  range="{{xinjiuchengduList}}">
+    <view class="down-item-picker-text">
+        {{xinjiuchengduIndex||xinjiuchengduIndex==0?xinjiuchengduList[xinjiuchengduIndex]:"请选择新旧程度"}}
+    </view>
+</picker>
+</view>
+
+    <view class="item-box">
+        <view class="item-label">规格</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.guige==true}}"  placeholder="规格" model:value="{{guige}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">品牌</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.pinpai==true}}"  placeholder="品牌" model:value="{{pinpai}}" />
+    </view>
+
+    <com-edit></com-edit>
+
+    <view class="item-box">
+        <view class="item-label">收藏数量</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.storeupnum==true}}"  placeholder="收藏数量" model:value="{{storeupnum}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">价格</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.price==true}}"  placeholder="价格" model:value="{{price}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">卖家账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.maijiazhanghao==true}}"  placeholder="卖家账号" model:value="{{maijiazhanghao}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">卖家姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.maijiaxingming==true}}"  placeholder="卖家姓名" model:value="{{maijiaxingming}}" />
+    </view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

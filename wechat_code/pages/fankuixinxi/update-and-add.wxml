@@ -1,0 +1,67 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+    <!-- 无   maijiazhanghao 下2  -->
+<view class="item-box">
+    <view class="item-label" >卖家账号</view>
+    <picker   class="down-item-picker"     bindchange="maijiazhanghaoChange" value="{{maijiazhanghaoIndex}}"  range="{{maijiazhanghaoList}}">
+                <view class="down-item-picker-text">
+                    {{maijiazhanghaoIndex||maijiazhanghaoIndex==0?maijiazhanghaoList[maijiazhanghaoIndex]:"请选择卖家账号"}}
+                </view>
+    </picker>
+</view>
+    <view class="item-box">
+        <!-- 随 -->
+
+        <view class="item-label">卖家姓名</view>
+        <input  class="item-input" type="text"   placeholder="卖家姓名" model:value="{{maijiaxingming}}" />
+    </view>
+    <com-edit></com-edit>
+    <view class="item-box"  >
+        <view class="item-label">留言时间</view>
+        <view class="down-item-picker"  bindtap="onliuyanshijianTap">
+            <view class="down-item-picker-text">         {{liuyanshijian}}</view>
+        </view>
+    </view>
+    <com-date isShowPicker="{{showliuyanshijian}}" bind:dateHandler="liuyanshijianTap"></com-date>
+
+    <view class="item-box">
+        <view class="item-label">用户账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yonghuzhanghao==true}}"  placeholder="用户账号" model:value="{{yonghuzhanghao}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">用户姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yonghuxingming==true}}"  placeholder="用户姓名" model:value="{{yonghuxingming}}" />
+    </view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

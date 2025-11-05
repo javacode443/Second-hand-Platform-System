@@ -1,0 +1,115 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+
+    <view class="item-box">
+        <view class="item-label">商品名称</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.shangpinmingcheng==true}}"  placeholder="商品名称" model:value="{{shangpinmingcheng}}" />
+    </view>
+
+<view class="item-box"    bindtap="uploadshangpintupian">
+    <view   class="item-label">商品图片</view>
+    <image  src="{{shangpintupianPath?shangpintupianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+<view class="item-box">
+<view class="item-label" >商品类型</view>
+<picker   class="down-item-picker"     bindchange="shangpinleixingChange" value="{{shangpinleixingIndex}}"  range="{{shangpinleixingList}}">
+    <view class="down-item-picker-text">
+        {{shangpinleixingIndex||shangpinleixingIndex==0?shangpinleixingList[shangpinleixingIndex]:"请选择商品类型"}}
+    </view>
+</picker>
+</view>
+
+    <view class="item-box">
+        <view class="item-label">新旧程度</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.xinjiuchengdu==true}}"  placeholder="新旧程度" model:value="{{xinjiuchengdu}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">接受价位</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.jieshoujiawei==true}}"  placeholder="接受价位" model:value="{{jieshoujiawei}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">求购数量</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.qiugoushuliang==true}}"  placeholder="求购数量" model:value="{{qiugoushuliang}}" />
+    </view>
+
+    <view class="item-box"  >
+        <view class="item-label">发布时间</view>
+        <view class="down-item-picker"  bindtap="onfabushijianTap">
+            <view class="down-item-picker-text">         {{fabushijian}}</view>
+        </view>
+    </view>
+    <com-date isShowPicker="{{showfabushijian}}" bind:dateHandler="fabushijianTap"></com-date>
+
+    <view class="item-box">
+        <view class="item-label">求购账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.qiugouzhanghao==true}}"  placeholder="求购账号" model:value="{{qiugouzhanghao}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">联系电话</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.lianxidianhua==true}}"  placeholder="联系电话" model:value="{{lianxidianhua}}" />
+    </view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>
